@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-29T09:27:05.385214Z",
-  "generated_at_ist": "2026-11-29T14:57:05.385217+05:30",
+  "generated_at_utc": "2026-11-29T18:17:31.222675Z",
+  "generated_at_ist": "2026-11-29T23:47:31.222678+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
@@ -191,7 +191,7 @@
           "position": 1,
           "code": "ANT",
           "name": "Antonelli",
-          "points": 402,
+          "points": 427,
           "team": "Mercedes",
           "color": "#27F4D2"
         },
@@ -199,31 +199,31 @@
           "position": 2,
           "code": "VER",
           "name": "Verstappen",
-          "points": 304,
+          "points": 316,
           "team": "Red Bull",
           "color": "#3671C6"
         },
         {
           "position": 3,
-          "code": "HAM",
-          "name": "Hamilton",
-          "points": 267,
-          "team": "Ferrari",
-          "color": "#E8002D"
+          "code": "RUS",
+          "name": "Russell",
+          "points": 282,
+          "team": "Mercedes",
+          "color": "#27F4D2"
         },
         {
           "position": 4,
-          "code": "RUS",
-          "name": "Russell",
-          "points": 264,
-          "team": "Mercedes",
-          "color": "#27F4D2"
+          "code": "HAM",
+          "name": "Hamilton",
+          "points": 275,
+          "team": "Ferrari",
+          "color": "#E8002D"
         },
         {
           "position": 5,
           "code": "NOR",
           "name": "Norris",
-          "points": 264,
+          "points": 274,
           "team": "McLaren",
           "color": "#FF8000"
         },
@@ -231,7 +231,7 @@
           "position": 6,
           "code": "LEC",
           "name": "Leclerc",
-          "points": 250,
+          "points": 256,
           "team": "Ferrari",
           "color": "#E8002D"
         },
@@ -239,7 +239,7 @@
           "position": 7,
           "code": "PIA",
           "name": "Piastri",
-          "points": 167,
+          "points": 182,
           "team": "McLaren",
           "color": "#FF8000"
         },
@@ -247,7 +247,7 @@
           "position": 8,
           "code": "HAD",
           "name": "Hadjar",
-          "points": 122,
+          "points": 126,
           "team": "Red Bull",
           "color": "#3671C6"
         },
@@ -255,7 +255,7 @@
           "position": 9,
           "code": "LAW",
           "name": "Lawson",
-          "points": 89,
+          "points": 91,
           "team": "Red Bull",
           "color": "#3671C6"
         },
@@ -272,31 +272,31 @@
         {
           "position": 1,
           "name": "Mercedes",
-          "points": 666,
+          "points": 709,
           "color": "#27F4D2"
         },
         {
           "position": 2,
           "name": "Ferrari",
-          "points": 517,
+          "points": 531,
           "color": "#E8002D"
         },
         {
           "position": 3,
           "name": "Red Bull",
-          "points": 440,
+          "points": 456,
           "color": "#3671C6"
         },
         {
           "position": 4,
           "name": "McLaren",
-          "points": 431,
+          "points": 456,
           "color": "#FF8000"
         },
         {
           "position": 5,
           "name": "RB F1 Team",
-          "points": 114,
+          "points": 116,
           "color": "#6692FF"
         },
         {
@@ -314,7 +314,7 @@
         {
           "position": 8,
           "name": "Audi",
-          "points": 28,
+          "points": 29,
           "color": "#009982"
         },
         {
@@ -873,5 +873,8 @@
       }
     ]
   },
-  "_warnings": []
+  "_warnings": [
+    "F1 fetch failed: HTTP Error 401: Unauthorized",
+    "F1 empty; reused previous feed's races (last-known-good)"
+  ]
 }
