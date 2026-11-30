@@ -1,102 +1,55 @@
 {
-  "generated_at_utc": "2026-11-29T18:17:31.222675Z",
-  "generated_at_ist": "2026-11-29T23:47:31.222678+05:30",
+  "generated_at_utc": "2026-11-30T00:47:31.969334Z",
+  "generated_at_ist": "2026-11-30T06:17:31.969337+05:30",
   "f1": {
     "next": {
-      "name": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
-      "short_name": "Qatar Grand Prix",
-      "round": 1301,
-      "circuit": "Lusail",
-      "location": "Lusail",
-      "country": "Qatar",
-      "flag_emoji": "🇶🇦",
+      "name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+      "short_name": "Abu Dhabi Grand Prix",
+      "round": 1302,
+      "circuit": "Yas Marina Circuit",
+      "location": "Yas Marina",
+      "country": "United Arab Emirates",
+      "flag_emoji": "🇦🇪",
       "external_url": "https://www.formula1.com/en/racing/2026.html",
       "sessions": [
         {
           "type": "FP1",
-          "start_utc": "2026-11-27T13:30:00+00:00",
-          "end_utc": "2026-11-27T14:30:00+00:00",
-          "start_ist": "2026-11-27T19:00:00+05:30",
-          "end_ist": "2026-11-27T20:00:00+05:30"
+          "start_utc": "2026-12-04T09:30:00+00:00",
+          "end_utc": "2026-12-04T10:30:00+00:00",
+          "start_ist": "2026-12-04T15:00:00+05:30",
+          "end_ist": "2026-12-04T16:00:00+05:30"
         },
         {
           "type": "FP2",
-          "start_utc": "2026-11-27T17:00:00+00:00",
-          "end_utc": "2026-11-27T18:00:00+00:00",
-          "start_ist": "2026-11-27T22:30:00+05:30",
-          "end_ist": "2026-11-27T23:30:00+05:30"
+          "start_utc": "2026-12-04T13:00:00+00:00",
+          "end_utc": "2026-12-04T14:00:00+00:00",
+          "start_ist": "2026-12-04T18:30:00+05:30",
+          "end_ist": "2026-12-04T19:30:00+05:30"
         },
         {
           "type": "FP3",
-          "start_utc": "2026-11-28T14:30:00+00:00",
-          "end_utc": "2026-11-28T15:30:00+00:00",
-          "start_ist": "2026-11-28T20:00:00+05:30",
-          "end_ist": "2026-11-28T21:00:00+05:30"
+          "start_utc": "2026-12-05T10:30:00+00:00",
+          "end_utc": "2026-12-05T11:30:00+00:00",
+          "start_ist": "2026-12-05T16:00:00+05:30",
+          "end_ist": "2026-12-05T17:00:00+05:30"
         },
         {
           "type": "Qualifying",
-          "start_utc": "2026-11-28T18:00:00+00:00",
-          "end_utc": "2026-11-28T19:00:00+00:00",
-          "start_ist": "2026-11-28T23:30:00+05:30",
-          "end_ist": "2026-11-29T00:30:00+05:30"
+          "start_utc": "2026-12-05T14:00:00+00:00",
+          "end_utc": "2026-12-05T15:00:00+00:00",
+          "start_ist": "2026-12-05T19:30:00+05:30",
+          "end_ist": "2026-12-05T20:30:00+05:30"
         },
         {
           "type": "Race",
-          "start_utc": "2026-11-29T16:00:00+00:00",
-          "end_utc": "2026-11-29T18:00:00+00:00",
-          "start_ist": "2026-11-29T21:30:00+05:30",
-          "end_ist": "2026-11-29T23:30:00+05:30"
+          "start_utc": "2026-12-06T13:00:00+00:00",
+          "end_utc": "2026-12-06T15:00:00+00:00",
+          "start_ist": "2026-12-06T18:30:00+05:30",
+          "end_ist": "2026-12-06T20:30:00+05:30"
         }
       ]
     },
     "upcoming": [
-      {
-        "name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
-        "short_name": "Abu Dhabi Grand Prix",
-        "round": 1302,
-        "circuit": "Yas Marina Circuit",
-        "location": "Yas Marina",
-        "country": "United Arab Emirates",
-        "flag_emoji": "🇦🇪",
-        "external_url": "https://www.formula1.com/en/racing/2026.html",
-        "sessions": [
-          {
-            "type": "FP1",
-            "start_utc": "2026-12-04T09:30:00+00:00",
-            "end_utc": "2026-12-04T10:30:00+00:00",
-            "start_ist": "2026-12-04T15:00:00+05:30",
-            "end_ist": "2026-12-04T16:00:00+05:30"
-          },
-          {
-            "type": "FP2",
-            "start_utc": "2026-12-04T13:00:00+00:00",
-            "end_utc": "2026-12-04T14:00:00+00:00",
-            "start_ist": "2026-12-04T18:30:00+05:30",
-            "end_ist": "2026-12-04T19:30:00+05:30"
-          },
-          {
-            "type": "FP3",
-            "start_utc": "2026-12-05T10:30:00+00:00",
-            "end_utc": "2026-12-05T11:30:00+00:00",
-            "start_ist": "2026-12-05T16:00:00+05:30",
-            "end_ist": "2026-12-05T17:00:00+05:30"
-          },
-          {
-            "type": "Qualifying",
-            "start_utc": "2026-12-05T14:00:00+00:00",
-            "end_utc": "2026-12-05T15:00:00+00:00",
-            "start_ist": "2026-12-05T19:30:00+05:30",
-            "end_ist": "2026-12-05T20:30:00+05:30"
-          },
-          {
-            "type": "Race",
-            "start_utc": "2026-12-06T13:00:00+00:00",
-            "end_utc": "2026-12-06T15:00:00+00:00",
-            "start_ist": "2026-12-06T18:30:00+05:30",
-            "end_ist": "2026-12-06T20:30:00+05:30"
-          }
-        ]
-      },
       {
         "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
         "short_name": "Pre-Season Testing",
@@ -181,6 +134,53 @@
             "end_utc": "2027-03-14T13:00:00+00:00",
             "start_ist": "2027-03-14T16:30:00+05:30",
             "end_ist": "2027-03-14T18:30:00+05:30"
+          }
+        ]
+      },
+      {
+        "name": "FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027",
+        "short_name": "Saudi Arabian Grand Prix",
+        "round": 1311,
+        "circuit": "Jeddah",
+        "location": "Jeddah",
+        "country": "Saudi Arabia",
+        "flag_emoji": "🇸🇦",
+        "external_url": "https://www.formula1.com/en/racing/2027.html",
+        "sessions": [
+          {
+            "type": "FP1",
+            "start_utc": "2027-03-19T08:00:00+00:00",
+            "end_utc": "2027-03-19T09:00:00+00:00",
+            "start_ist": "2027-03-19T13:30:00+05:30",
+            "end_ist": "2027-03-19T14:30:00+05:30"
+          },
+          {
+            "type": "FP2",
+            "start_utc": "2027-03-19T11:00:00+00:00",
+            "end_utc": "2027-03-19T12:00:00+00:00",
+            "start_ist": "2027-03-19T16:30:00+05:30",
+            "end_ist": "2027-03-19T17:30:00+05:30"
+          },
+          {
+            "type": "FP3",
+            "start_utc": "2027-03-20T08:00:00+00:00",
+            "end_utc": "2027-03-20T09:00:00+00:00",
+            "start_ist": "2027-03-20T13:30:00+05:30",
+            "end_ist": "2027-03-20T14:30:00+05:30"
+          },
+          {
+            "type": "Qualifying",
+            "start_utc": "2027-03-20T11:00:00+00:00",
+            "end_utc": "2027-03-20T12:00:00+00:00",
+            "start_ist": "2027-03-20T16:30:00+05:30",
+            "end_ist": "2027-03-20T17:30:00+05:30"
+          },
+          {
+            "type": "Race",
+            "start_utc": "2027-03-21T11:00:00+00:00",
+            "end_utc": "2027-03-21T13:00:00+00:00",
+            "start_ist": "2027-03-21T16:30:00+05:30",
+            "end_ist": "2027-03-21T18:30:00+05:30"
           }
         ]
       }
@@ -873,8 +873,5 @@
       }
     ]
   },
-  "_warnings": [
-    "F1 fetch failed: HTTP Error 401: Unauthorized",
-    "F1 empty; reused previous feed's races (last-known-good)"
-  ]
+  "_warnings": []
 }
