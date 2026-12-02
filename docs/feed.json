@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-01T12:12:30.948173Z",
-  "generated_at_ist": "2026-12-01T17:42:30.948175+05:30",
+  "generated_at_utc": "2026-12-02T10:48:00.444325Z",
+  "generated_at_ist": "2026-12-02T16:18:00.444327+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
@@ -478,7 +478,7 @@
             "blue_country": "Russia",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI",
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/SUSURKAEV_BAISANGUR_L_11-15.png?itok=agTj8rgW",
-            "weight_class": "Middleweight Bout",
+            "weight_class": "Light Heavyweight Bout",
             "title_fight": false
           },
           {
@@ -596,8 +596,8 @@
             "blue": "Gabriel Bonfim",
             "red_rank": "#6",
             "blue_rank": "#5",
-            "red_odds": "-130",
-            "blue_odds": "+110",
+            "red_odds": "-135",
+            "blue_odds": "+115",
             "red_country": "United States",
             "blue_country": "Brazil",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/BRADY_SEAN_L_05-09.png?itok=8fki7UPx",
