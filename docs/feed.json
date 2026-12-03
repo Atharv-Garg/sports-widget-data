@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-02T10:48:00.444325Z",
-  "generated_at_ist": "2026-12-02T16:18:00.444327+05:30",
+  "generated_at_utc": "2026-12-03T13:19:46.238670Z",
+  "generated_at_ist": "2026-12-03T18:49:46.238672+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
@@ -679,8 +679,8 @@
             "blue": "Manel Kape",
             "red_rank": "C",
             "blue_rank": "#1",
-            "red_odds": "-135",
-            "blue_odds": "+115",
+            "red_odds": "-125",
+            "blue_odds": "+105",
             "red_country": "Myanmar",
             "blue_country": "Portugal",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/VAN_JOSHUA_L_BELT_09-19.png?itok=bbecsBBL",
