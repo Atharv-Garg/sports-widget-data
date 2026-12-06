@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T03:55:10.753761Z",
-  "generated_at_ist": "2026-12-06T09:25:10.753763+05:30",
+  "generated_at_utc": "2026-12-06T13:26:18.877615Z",
+  "generated_at_ist": "2026-12-06T18:56:18.877619+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
@@ -334,172 +334,89 @@
   },
   "ufc": {
     "next": {
-      "name": "UFC Fight Night: Adesanya vs Kopylov",
-      "kind": "Fight Night",
-      "venue": "The Venue",
-      "city": "Riyadh Saudi Arabia",
+      "name": "UFC 335: Oliveira vs Lopes",
+      "kind": "PPV",
+      "venue": "T-Mobile Arena",
+      "city": "Las Vegas United States",
       "country": "",
-      "main_card_start_utc": "2026-12-05T18:00:00Z",
+      "main_card_start_utc": "2026-12-13T02:00:00Z",
       "main_card": [
         {
-          "red": "Israel Adesanya",
-          "blue": "Roman Kopylov",
-          "red_rank": "#9",
-          "blue_rank": "#14",
-          "red_odds": "-175",
-          "blue_odds": "+145",
-          "red_country": "Nigeria",
-          "blue_country": "Russia",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ADESANYA_ISRAEL_L_12-05.png?itok=F331Wud5",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/KOPYLOV_ROMAN_R_12-05.png?itok=-btLr5Hf",
-          "weight_class": "Middleweight Bout",
-          "title_fight": false
-        },
-        {
-          "red": "Ian Machado Garry",
-          "blue": "Yaroslav Amosov",
-          "red_rank": "#1",
-          "blue_rank": "#12",
-          "red_odds": "-160",
-          "blue_odds": "+135",
-          "red_country": "Ireland",
-          "blue_country": "Ukraine",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/MACHADO_GARRY_IAN_L_12-05.png?itok=yXjU0g3Z",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/AMOSOV_YAROSLAV_R_12-05.png?itok=UDldYkvz",
-          "weight_class": "Welterweight Bout",
-          "title_fight": false
-        },
-        {
-          "red": "Luke Riley",
-          "blue": "Gabriel Santos",
-          "red_rank": "",
+          "red": "Charles Oliveira",
+          "blue": "Diego Lopes",
+          "red_rank": "#3",
           "blue_rank": "",
-          "red_odds": "-125",
-          "blue_odds": "+105",
-          "red_country": "England",
-          "blue_country": "Brazil",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/RILEY_LUKE_L_12-05.png?itok=afScPVO7",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SANTOS_GABRIEL_R_12-05.png?itok=XISIbYou",
-          "weight_class": "Featherweight Bout",
-          "title_fight": false
-        },
-        {
-          "red": "Levan Chokheli",
-          "blue": "Islam Dulatov",
-          "red_rank": "",
-          "blue_rank": "",
-          "red_odds": "+135",
-          "blue_odds": "-160",
-          "red_country": "Georgia",
-          "blue_country": "Türkiye",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CHOKHELI_LEVAN_L_12-05.png?itok=XIbiv34F",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DULATOV_ISLAM_R_12-05.png?itok=9pYo0XbQ",
-          "weight_class": "Welterweight Bout",
-          "title_fight": false
-        },
-        {
-          "red": "Mairon Santos",
-          "blue": "Akbar Abdullaev",
-          "red_rank": "",
-          "blue_rank": "",
-          "red_odds": "+260",
-          "blue_odds": "-320",
+          "red_odds": "-150",
+          "blue_odds": "+125",
           "red_country": "Brazil",
-          "blue_country": "Kyrgyzstan",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SANTOS_MAIRON_L_12-05.png?itok=-O64WBRy",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ABDULLAEV_AKBAR_R_12-05.png?itok=fkzpDFOK",
+          "blue_country": "Brazil",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_L_BMFMOCK.png?itok=ZzbBba4A",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/LOPES_DIEGO_R_01-31.png?itok=EB0y4HHj",
           "weight_class": "Lightweight Bout",
+          "title_fight": false
+        },
+        {
+          "red": "Alex Pereira",
+          "blue": "Sergei Pavlovich",
+          "red_rank": "",
+          "blue_rank": "#3",
+          "red_odds": "+160",
+          "blue_odds": "-190",
+          "red_country": "Brazil",
+          "blue_country": "Russia",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PAVLOVICH_SERGEI_R_06-22.png?itok=ud2uD1Tl",
+          "weight_class": "Heavyweight Bout",
+          "title_fight": false
+        },
+        {
+          "red": "Brandon Moreno",
+          "blue": "Charles Johnson",
+          "red_rank": "#8",
+          "blue_rank": "#14",
+          "red_odds": "-225",
+          "blue_odds": "+185",
+          "red_country": "Mexico",
+          "blue_country": "United States",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/MORENO_BRANDON_L_09-12.png?itok=ot9Qm8dd",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/JOHNSON_CHARLES_R_01-24.png?itok=lctx4p36",
+          "weight_class": "Flyweight Bout",
+          "title_fight": false
+        },
+        {
+          "red": "Damian Pinas",
+          "blue": "Chris Ewert",
+          "red_rank": "",
+          "blue_rank": "",
+          "red_odds": "-1000",
+          "blue_odds": "+650",
+          "red_country": "Aruba",
+          "blue_country": "Chile",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT",
+          "weight_class": "Light Heavyweight Bout",
+          "title_fight": false
+        },
+        {
+          "red": "Kyler Phillips",
+          "blue": "Ethyn Ewing",
+          "red_rank": "",
+          "blue_rank": "",
+          "red_odds": "+220",
+          "blue_odds": "-275",
+          "red_country": "United States",
+          "blue_country": "United States",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/PHILLIPS_KYLER_L_04-18.png?itok=_NHWnCe-",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6",
+          "weight_class": "Bantamweight Bout",
           "title_fight": false
         }
       ],
-      "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+      "url": "https://www.ufc.com/event/ufc-335",
       "_source": "ufc.com",
-      "main_card_start_ist": "2026-12-05T23:30:00+05:30"
+      "main_card_start_ist": "2026-12-13T07:30:00+05:30"
     },
     "upcoming": [
-      {
-        "name": "UFC 335: Oliveira vs Lopes",
-        "kind": "PPV",
-        "venue": "T-Mobile Arena",
-        "city": "Las Vegas United States",
-        "country": "",
-        "main_card_start_utc": "2026-12-13T02:00:00Z",
-        "main_card": [
-          {
-            "red": "Charles Oliveira",
-            "blue": "Diego Lopes",
-            "red_rank": "#3",
-            "blue_rank": "",
-            "red_odds": "-150",
-            "blue_odds": "+125",
-            "red_country": "Brazil",
-            "blue_country": "Brazil",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_L_BMFMOCK.png?itok=ZzbBba4A",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/LOPES_DIEGO_R_01-31.png?itok=EB0y4HHj",
-            "weight_class": "Lightweight Bout",
-            "title_fight": false
-          },
-          {
-            "red": "Alex Pereira",
-            "blue": "Sergei Pavlovich",
-            "red_rank": "",
-            "blue_rank": "#3",
-            "red_odds": "+160",
-            "blue_odds": "-190",
-            "red_country": "Brazil",
-            "blue_country": "Russia",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PAVLOVICH_SERGEI_R_06-22.png?itok=ud2uD1Tl",
-            "weight_class": "Heavyweight Bout",
-            "title_fight": false
-          },
-          {
-            "red": "Brandon Moreno",
-            "blue": "Charles Johnson",
-            "red_rank": "#8",
-            "blue_rank": "#14",
-            "red_odds": "-225",
-            "blue_odds": "+185",
-            "red_country": "Mexico",
-            "blue_country": "United States",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/MORENO_BRANDON_L_09-12.png?itok=ot9Qm8dd",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/JOHNSON_CHARLES_R_01-24.png?itok=lctx4p36",
-            "weight_class": "Flyweight Bout",
-            "title_fight": false
-          },
-          {
-            "red": "Damian Pinas",
-            "blue": "Chris Ewert",
-            "red_rank": "",
-            "blue_rank": "",
-            "red_odds": "-1000",
-            "blue_odds": "+650",
-            "red_country": "Aruba",
-            "blue_country": "Chile",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT",
-            "weight_class": "Light Heavyweight Bout",
-            "title_fight": false
-          },
-          {
-            "red": "Kyler Phillips",
-            "blue": "Ethyn Ewing",
-            "red_rank": "",
-            "blue_rank": "",
-            "red_odds": "+220",
-            "blue_odds": "-275",
-            "red_country": "United States",
-            "blue_country": "United States",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/PHILLIPS_KYLER_L_04-18.png?itok=_NHWnCe-",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6",
-            "weight_class": "Bantamweight Bout",
-            "title_fight": false
-          }
-        ],
-        "url": "https://www.ufc.com/event/ufc-335",
-        "_source": "ufc.com",
-        "main_card_start_ist": "2026-12-13T07:30:00+05:30"
-      },
       {
         "name": "UFC Fight Night: Rodriguez vs Garcia",
         "kind": "Fight Night",
@@ -873,5 +790,8 @@
       }
     ]
   },
-  "_warnings": []
+  "_warnings": [
+    "F1 fetch failed: HTTP Error 401: Unauthorized",
+    "F1 empty; reused previous feed's races (last-known-good)"
+  ]
 }
