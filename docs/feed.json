@@ -1,95 +1,48 @@
 {
-  "generated_at_utc": "2026-12-06T13:26:18.877615Z",
-  "generated_at_ist": "2026-12-06T18:56:18.877619+05:30",
+  "generated_at_utc": "2026-12-06T21:29:24.249117Z",
+  "generated_at_ist": "2026-12-07T02:59:24.249119+05:30",
   "f1": {
     "next": {
-      "name": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
-      "short_name": "Abu Dhabi Grand Prix",
-      "round": 1302,
-      "circuit": "Yas Marina Circuit",
-      "location": "Yas Marina",
-      "country": "United Arab Emirates",
-      "flag_emoji": "🇦🇪",
-      "external_url": "https://www.formula1.com/en/racing/2026.html",
+      "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
+      "short_name": "Pre-Season Testing",
+      "round": 1309,
+      "circuit": "Sakhir",
+      "location": "Sakhir",
+      "country": "Bahrain",
+      "flag_emoji": "🇧🇭",
+      "external_url": "https://www.formula1.com/en/racing/2027.html",
       "sessions": [
         {
-          "type": "FP1",
-          "start_utc": "2026-12-04T09:30:00+00:00",
-          "end_utc": "2026-12-04T10:30:00+00:00",
-          "start_ist": "2026-12-04T15:00:00+05:30",
-          "end_ist": "2026-12-04T16:00:00+05:30"
+          "type": "Day 1",
+          "start_utc": "2027-02-24T04:00:00+00:00",
+          "end_utc": "2027-02-24T12:00:00+00:00",
+          "start_ist": "2027-02-24T09:30:00+05:30",
+          "end_ist": "2027-02-24T17:30:00+05:30"
         },
         {
-          "type": "FP2",
-          "start_utc": "2026-12-04T13:00:00+00:00",
-          "end_utc": "2026-12-04T14:00:00+00:00",
-          "start_ist": "2026-12-04T18:30:00+05:30",
-          "end_ist": "2026-12-04T19:30:00+05:30"
+          "type": "Day 2",
+          "start_utc": "2027-02-25T04:00:00+00:00",
+          "end_utc": "2027-02-25T12:00:00+00:00",
+          "start_ist": "2027-02-25T09:30:00+05:30",
+          "end_ist": "2027-02-25T17:30:00+05:30"
         },
         {
-          "type": "FP3",
-          "start_utc": "2026-12-05T10:30:00+00:00",
-          "end_utc": "2026-12-05T11:30:00+00:00",
-          "start_ist": "2026-12-05T16:00:00+05:30",
-          "end_ist": "2026-12-05T17:00:00+05:30"
+          "type": "Day 3",
+          "start_utc": "2027-02-26T04:00:00+00:00",
+          "end_utc": "2027-02-26T12:00:00+00:00",
+          "start_ist": "2027-02-26T09:30:00+05:30",
+          "end_ist": "2027-02-26T17:30:00+05:30"
         },
         {
-          "type": "Qualifying",
-          "start_utc": "2026-12-05T14:00:00+00:00",
-          "end_utc": "2026-12-05T15:00:00+00:00",
-          "start_ist": "2026-12-05T19:30:00+05:30",
-          "end_ist": "2026-12-05T20:30:00+05:30"
-        },
-        {
-          "type": "Race",
-          "start_utc": "2026-12-06T13:00:00+00:00",
-          "end_utc": "2026-12-06T15:00:00+00:00",
-          "start_ist": "2026-12-06T18:30:00+05:30",
-          "end_ist": "2026-12-06T20:30:00+05:30"
+          "type": "Day 4",
+          "start_utc": "2027-02-27T04:00:00+00:00",
+          "end_utc": "2027-02-27T12:00:00+00:00",
+          "start_ist": "2027-02-27T09:30:00+05:30",
+          "end_ist": "2027-02-27T17:30:00+05:30"
         }
       ]
     },
     "upcoming": [
-      {
-        "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
-        "short_name": "Pre-Season Testing",
-        "round": 1309,
-        "circuit": "Sakhir",
-        "location": "Sakhir",
-        "country": "Bahrain",
-        "flag_emoji": "🇧🇭",
-        "external_url": "https://www.formula1.com/en/racing/2027.html",
-        "sessions": [
-          {
-            "type": "Day 1",
-            "start_utc": "2027-02-24T04:00:00+00:00",
-            "end_utc": "2027-02-24T12:00:00+00:00",
-            "start_ist": "2027-02-24T09:30:00+05:30",
-            "end_ist": "2027-02-24T17:30:00+05:30"
-          },
-          {
-            "type": "Day 2",
-            "start_utc": "2027-02-25T04:00:00+00:00",
-            "end_utc": "2027-02-25T12:00:00+00:00",
-            "start_ist": "2027-02-25T09:30:00+05:30",
-            "end_ist": "2027-02-25T17:30:00+05:30"
-          },
-          {
-            "type": "Day 3",
-            "start_utc": "2027-02-26T04:00:00+00:00",
-            "end_utc": "2027-02-26T12:00:00+00:00",
-            "start_ist": "2027-02-26T09:30:00+05:30",
-            "end_ist": "2027-02-26T17:30:00+05:30"
-          },
-          {
-            "type": "Day 4",
-            "start_utc": "2027-02-27T04:00:00+00:00",
-            "end_utc": "2027-02-27T12:00:00+00:00",
-            "start_ist": "2027-02-27T09:30:00+05:30",
-            "end_ist": "2027-02-27T17:30:00+05:30"
-          }
-        ]
-      },
       {
         "name": "FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027",
         "short_name": "Bahrain Grand Prix",
@@ -183,6 +136,53 @@
             "end_ist": "2027-03-21T18:30:00+05:30"
           }
         ]
+      },
+      {
+        "name": "FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027",
+        "short_name": "Australian Grand Prix",
+        "round": 1312,
+        "circuit": "Melbourne",
+        "location": "Melbourne",
+        "country": "Australia",
+        "flag_emoji": "🇦🇺",
+        "external_url": "https://www.formula1.com/en/racing/2027.html",
+        "sessions": [
+          {
+            "type": "FP1",
+            "start_utc": "2027-04-02T01:00:00+00:00",
+            "end_utc": "2027-04-02T02:00:00+00:00",
+            "start_ist": "2027-04-02T06:30:00+05:30",
+            "end_ist": "2027-04-02T07:30:00+05:30"
+          },
+          {
+            "type": "Sprint Quali",
+            "start_utc": "2027-04-02T04:00:00+00:00",
+            "end_utc": "2027-04-02T05:00:00+00:00",
+            "start_ist": "2027-04-02T09:30:00+05:30",
+            "end_ist": "2027-04-02T10:30:00+05:30"
+          },
+          {
+            "type": "Sprint",
+            "start_utc": "2027-04-03T01:00:00+00:00",
+            "end_utc": "2027-04-03T02:00:00+00:00",
+            "start_ist": "2027-04-03T06:30:00+05:30",
+            "end_ist": "2027-04-03T07:30:00+05:30"
+          },
+          {
+            "type": "Qualifying",
+            "start_utc": "2027-04-03T04:00:00+00:00",
+            "end_utc": "2027-04-03T05:00:00+00:00",
+            "start_ist": "2027-04-03T09:30:00+05:30",
+            "end_ist": "2027-04-03T10:30:00+05:30"
+          },
+          {
+            "type": "Race",
+            "start_utc": "2027-04-04T04:00:00+00:00",
+            "end_utc": "2027-04-04T06:00:00+00:00",
+            "start_ist": "2027-04-04T09:30:00+05:30",
+            "end_ist": "2027-04-04T11:30:00+05:30"
+          }
+        ]
       }
     ],
     "standings": {
@@ -191,7 +191,7 @@
           "position": 1,
           "code": "ANT",
           "name": "Antonelli",
-          "points": 427,
+          "points": 442,
           "team": "Mercedes",
           "color": "#27F4D2"
         },
@@ -199,7 +199,7 @@
           "position": 2,
           "code": "VER",
           "name": "Verstappen",
-          "points": 316,
+          "points": 341,
           "team": "Red Bull",
           "color": "#3671C6"
         },
@@ -207,31 +207,31 @@
           "position": 3,
           "code": "RUS",
           "name": "Russell",
-          "points": 282,
+          "points": 292,
           "team": "Mercedes",
           "color": "#27F4D2"
         },
         {
           "position": 4,
-          "code": "HAM",
-          "name": "Hamilton",
-          "points": 275,
-          "team": "Ferrari",
-          "color": "#E8002D"
+          "code": "NOR",
+          "name": "Norris",
+          "points": 286,
+          "team": "McLaren",
+          "color": "#FF8000"
         },
         {
           "position": 5,
-          "code": "NOR",
-          "name": "Norris",
-          "points": 274,
-          "team": "McLaren",
-          "color": "#FF8000"
+          "code": "HAM",
+          "name": "Hamilton",
+          "points": 283,
+          "team": "Ferrari",
+          "color": "#E8002D"
         },
         {
           "position": 6,
           "code": "LEC",
           "name": "Leclerc",
-          "points": 256,
+          "points": 262,
           "team": "Ferrari",
           "color": "#E8002D"
         },
@@ -239,7 +239,7 @@
           "position": 7,
           "code": "PIA",
           "name": "Piastri",
-          "points": 182,
+          "points": 200,
           "team": "McLaren",
           "color": "#FF8000"
         },
@@ -247,7 +247,7 @@
           "position": 8,
           "code": "HAD",
           "name": "Hadjar",
-          "points": 126,
+          "points": 130,
           "team": "Red Bull",
           "color": "#3671C6"
         },
@@ -263,7 +263,7 @@
           "position": 10,
           "code": "GAS",
           "name": "Gasly",
-          "points": 52,
+          "points": 54,
           "team": "Alpine F1 Team",
           "color": "#0093CC"
         }
@@ -272,26 +272,26 @@
         {
           "position": 1,
           "name": "Mercedes",
-          "points": 709,
+          "points": 734,
           "color": "#27F4D2"
         },
         {
           "position": 2,
           "name": "Ferrari",
-          "points": 531,
+          "points": 545,
           "color": "#E8002D"
         },
         {
           "position": 3,
-          "name": "Red Bull",
-          "points": 456,
-          "color": "#3671C6"
+          "name": "McLaren",
+          "points": 486,
+          "color": "#FF8000"
         },
         {
           "position": 4,
-          "name": "McLaren",
-          "points": 456,
-          "color": "#FF8000"
+          "name": "Red Bull",
+          "points": 485,
+          "color": "#3671C6"
         },
         {
           "position": 5,
@@ -302,13 +302,13 @@
         {
           "position": 6,
           "name": "Alpine F1 Team",
-          "points": 87,
+          "points": 89,
           "color": "#0093CC"
         },
         {
           "position": 7,
           "name": "Haas F1 Team",
-          "points": 31,
+          "points": 32,
           "color": "#B6BABD"
         },
         {
@@ -790,8 +790,5 @@
       }
     ]
   },
-  "_warnings": [
-    "F1 fetch failed: HTTP Error 401: Unauthorized",
-    "F1 empty; reused previous feed's races (last-known-good)"
-  ]
+  "_warnings": []
 }
