@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T21:29:24.249117Z",
-  "generated_at_ist": "2026-12-07T02:59:24.249119+05:30",
+  "generated_at_utc": "2026-12-07T02:53:26.399655Z",
+  "generated_at_ist": "2026-12-07T08:23:26.399658+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -207,7 +207,7 @@
           "position": 3,
           "code": "RUS",
           "name": "Russell",
-          "points": 292,
+          "points": 294,
           "team": "Mercedes",
           "color": "#27F4D2"
         },
@@ -215,7 +215,7 @@
           "position": 4,
           "code": "NOR",
           "name": "Norris",
-          "points": 286,
+          "points": 284,
           "team": "McLaren",
           "color": "#FF8000"
         },
@@ -272,7 +272,7 @@
         {
           "position": 1,
           "name": "Mercedes",
-          "points": 734,
+          "points": 736,
           "color": "#27F4D2"
         },
         {
@@ -283,15 +283,15 @@
         },
         {
           "position": 3,
-          "name": "McLaren",
-          "points": 486,
-          "color": "#FF8000"
-        },
-        {
-          "position": 4,
           "name": "Red Bull",
           "points": 485,
           "color": "#3671C6"
+        },
+        {
+          "position": 4,
+          "name": "McLaren",
+          "points": 484,
+          "color": "#FF8000"
         },
         {
           "position": 5,
@@ -360,8 +360,8 @@
           "blue": "Sergei Pavlovich",
           "red_rank": "",
           "blue_rank": "#3",
-          "red_odds": "+160",
-          "blue_odds": "-190",
+          "red_odds": "+165",
+          "blue_odds": "-200",
           "red_country": "Brazil",
           "blue_country": "Russia",
           "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK",
@@ -374,8 +374,8 @@
           "blue": "Charles Johnson",
           "red_rank": "#8",
           "blue_rank": "#14",
-          "red_odds": "-225",
-          "blue_odds": "+185",
+          "red_odds": "-240",
+          "blue_odds": "+195",
           "red_country": "Mexico",
           "blue_country": "United States",
           "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/MORENO_BRANDON_L_09-12.png?itok=ot9Qm8dd",
@@ -787,6 +787,18 @@
         "url": "https://www.ufc.com/event/ufc-337",
         "_source": "ufc.com",
         "main_card_start_ist": "2027-02-21T03:30:00+05:30"
+      },
+      {
+        "name": "Search results: Main event TBA",
+        "kind": "Event",
+        "venue": "",
+        "city": "",
+        "country": "",
+        "main_card_start_utc": "2027-02-28T01:00:00Z",
+        "main_card": [],
+        "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
+        "_source": "ufc.com",
+        "main_card_start_ist": "2027-02-28T06:30:00+05:30"
       }
     ]
   },
