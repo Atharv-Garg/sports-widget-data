@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T13:16:49.071895Z",
-  "generated_at_ist": "2026-12-07T18:46:49.071898+05:30",
+  "generated_at_utc": "2026-12-08T03:00:09.441661Z",
+  "generated_at_ist": "2026-12-08T08:30:09.441664+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -360,8 +360,8 @@
           "blue": "Sergei Pavlovich",
           "red_rank": "",
           "blue_rank": "#3",
-          "red_odds": "+160",
-          "blue_odds": "-190",
+          "red_odds": "+150",
+          "blue_odds": "-180",
           "red_country": "Brazil",
           "blue_country": "Russia",
           "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK",
@@ -384,6 +384,20 @@
           "title_fight": false
         },
         {
+          "red": "King Green",
+          "blue": "Jared Gordon",
+          "red_rank": "",
+          "blue_rank": "",
+          "red_odds": "-245",
+          "blue_odds": "+200",
+          "red_country": "United States",
+          "blue_country": "United States",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/GREEN_KING_L_10-03.png?itok=eq_58ylU",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/GORDON_JARED_R_05-09.png?itok=lo5-sjLn",
+          "weight_class": "Catchweight Bout",
+          "title_fight": false
+        },
+        {
           "red": "Damian Pinas",
           "blue": "Chris Ewert",
           "red_rank": "",
@@ -395,20 +409,6 @@
           "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI",
           "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT",
           "weight_class": "Light Heavyweight Bout",
-          "title_fight": false
-        },
-        {
-          "red": "Kyler Phillips",
-          "blue": "Ethyn Ewing",
-          "red_rank": "",
-          "blue_rank": "",
-          "red_odds": "+220",
-          "blue_odds": "-275",
-          "red_country": "United States",
-          "blue_country": "United States",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/PHILLIPS_KYLER_L_04-18.png?itok=_NHWnCe-",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6",
-          "weight_class": "Bantamweight Bout",
           "title_fight": false
         }
       ],
@@ -789,10 +789,10 @@
         "main_card_start_ist": "2027-02-21T03:30:00+05:30"
       },
       {
-        "name": "Search results: Main event TBA",
-        "kind": "Event",
-        "venue": "",
-        "city": "",
+        "name": "UFC Fight Night: TBD vs TBD: Main event TBA",
+        "kind": "Fight Night",
+        "venue": "Meta APEX",
+        "city": "Las Vegas United States",
         "country": "",
         "main_card_start_utc": "2027-02-28T01:00:00Z",
         "main_card": [],
