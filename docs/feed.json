@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T12:44:11.127587Z",
-  "generated_at_ist": "2026-12-09T18:14:11.127589+05:30",
+  "generated_at_utc": "2026-12-10T03:40:58.814918Z",
+  "generated_at_ist": "2026-12-10T09:10:58.814922+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -70,9 +70,9 @@
           {
             "type": "Sprint",
             "start_utc": "2027-03-13T12:00:00+00:00",
-            "end_utc": "2027-03-13T13:00:00+00:00",
+            "end_utc": "2027-03-13T12:44:00+00:00",
             "start_ist": "2027-03-13T17:30:00+05:30",
-            "end_ist": "2027-03-13T18:30:00+05:30"
+            "end_ist": "2027-03-13T18:14:00+05:30"
           },
           {
             "type": "Qualifying",
@@ -164,9 +164,9 @@
           {
             "type": "Sprint",
             "start_utc": "2027-04-03T02:00:00+00:00",
-            "end_utc": "2027-04-03T03:00:00+00:00",
+            "end_utc": "2027-04-03T02:44:00+00:00",
             "start_ist": "2027-04-03T07:30:00+05:30",
-            "end_ist": "2027-04-03T08:30:00+05:30"
+            "end_ist": "2027-04-03T08:14:00+05:30"
           },
           {
             "type": "Qualifying",
@@ -596,8 +596,8 @@
             "blue": "Manel Kape",
             "red_rank": "C",
             "blue_rank": "#1",
-            "red_odds": "-125",
-            "blue_odds": "+105",
+            "red_odds": "-135",
+            "blue_odds": "+115",
             "red_country": "Myanmar",
             "blue_country": "Portugal",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/VAN_JOSHUA_L_BELT_09-19.png?itok=bbecsBBL",
@@ -762,13 +762,69 @@
             "blue": "Bo Nickal",
             "red_rank": "#6",
             "blue_rank": "#14",
-            "red_odds": "-200",
-            "blue_odds": "+165",
+            "red_odds": "-245",
+            "blue_odds": "+200",
             "red_country": "United States",
             "blue_country": "United States",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-06/PYFER_JOE_L_06-29.png?itok=uphqCuCw",
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/NICKAL_BO_R_05-03.png?itok=P4NaoA3s",
             "weight_class": "Middleweight Bout",
+            "title_fight": false
+          },
+          {
+            "red": "Cody Garbrandt",
+            "blue": "Carlos Vera",
+            "red_rank": "",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "United States",
+            "blue_country": "Ecuador",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/GARBRANDT_CODY_L_07-11.png?itok=eDR5C3GP",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/VERA_CARLOS_R_02-17.png?itok=rlmE6uMP",
+            "weight_class": "Bantamweight Bout",
+            "title_fight": false
+          },
+          {
+            "red": "Jovan Leka",
+            "blue": "Thomas Petersen",
+            "red_rank": "",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "Serbia",
+            "blue_country": "United States",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/LEKA_JOVAN_L_08-01.png?itok=SC18yWrN",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/PETERSEN_THOMAS_R_11-07.png?itok=5Eijww8c",
+            "weight_class": "Heavyweight Bout",
+            "title_fight": false
+          },
+          {
+            "red": "Taner Trembley",
+            "blue": "Manolo Zecchini",
+            "red_rank": "",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "United States",
+            "blue_country": "Italy",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/TREMBLEY_TANER_R_08-18.png?itok=tbFIiwoJ",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/ZECCHINI_MANOLO_R_04-04.png?itok=a7YTT375",
+            "weight_class": "Featherweight Bout",
+            "title_fight": false
+          },
+          {
+            "red": "Mitch Raposo",
+            "blue": "Alex Perez",
+            "red_rank": "",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "United States",
+            "blue_country": "United States",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/RAPOSO_MITCH_L_11-07.png?itok=QZSufPYg",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PEREZ_ALEX_R_04-27.png?itok=33f_sFDd",
+            "weight_class": "Flyweight Bout",
             "title_fight": false
           }
         ],
