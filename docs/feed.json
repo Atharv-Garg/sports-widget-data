@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T18:56:11.066012Z",
-  "generated_at_ist": "2026-12-11T00:26:11.066015+05:30",
+  "generated_at_utc": "2026-12-11T09:42:06.975899Z",
+  "generated_at_ist": "2026-12-11T15:12:06.975902+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -344,14 +344,14 @@
         {
           "red": "Charles Oliveira",
           "blue": "Diego Lopes",
-          "red_rank": "#3",
+          "red_rank": "C",
           "blue_rank": "",
           "red_odds": "-150",
           "blue_odds": "+125",
           "red_country": "Brazil",
           "blue_country": "Brazil",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_L_BMFMOCK.png?itok=ZzbBba4A",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/LOPES_DIEGO_R_01-31.png?itok=EB0y4HHj",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/OLIVEIRA_CHARLES_L_BELT_12-12.png?itok=CspbRiYu",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/LOPES_DIEGO_R_12-12.png?itok=gUVbOryK",
           "weight_class": "Lightweight Bout",
           "title_fight": false
         },
@@ -365,7 +365,7 @@
           "red_country": "Brazil",
           "blue_country": "Russia",
           "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PAVLOVICH_SERGEI_R_06-22.png?itok=ud2uD1Tl",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PAVLOVICH_SERGEI_R_12-12.png?itok=csuu45ih",
           "weight_class": "Heavyweight Bout",
           "title_fight": false
         },
@@ -378,8 +378,8 @@
           "blue_odds": "+195",
           "red_country": "Mexico",
           "blue_country": "United States",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/MORENO_BRANDON_L_09-12.png?itok=ot9Qm8dd",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/JOHNSON_CHARLES_R_01-24.png?itok=lctx4p36",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/MORENO_BRANDON_L_12-12.png?itok=swGzhYGs",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/JOHNSON_CHARLES_R_12-12.png?itok=g_RUmUBI",
           "weight_class": "Flyweight Bout",
           "title_fight": false
         },
@@ -392,8 +392,8 @@
           "blue_odds": "+195",
           "red_country": "United States",
           "blue_country": "United States",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/GREEN_KING_L_10-03.png?itok=eq_58ylU",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/GORDON_JARED_R_05-09.png?itok=lo5-sjLn",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GREEN_KING_L_12-12.png?itok=-3gsKg4C",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GORDON_JARED_R_12-12.png?itok=tkPzvclL",
           "weight_class": "Catchweight Bout",
           "title_fight": false
         },
@@ -406,8 +406,8 @@
           "blue_odds": "+800",
           "red_country": "Aruba",
           "blue_country": "Chile",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PINAS_DAMIAN_L_12-12.png?itok=9yDxLCd1",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWERT_CHRIS_R_12-12.png?itok=X_J0R1Nn",
           "weight_class": "Light Heavyweight Bout",
           "title_fight": false
         }
@@ -430,8 +430,8 @@
             "blue": "Steve Garcia",
             "red_rank": "#8",
             "blue_rank": "#10",
-            "red_odds": "-",
-            "blue_odds": "-",
+            "red_odds": "-130",
+            "blue_odds": "+110",
             "red_country": "Mexico",
             "blue_country": "United States",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/RODRIGUEZ_YAIR_L_04-12.png?itok=JqQb9kBd",
