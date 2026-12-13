@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-12T18:05:28.094227Z",
-  "generated_at_ist": "2026-12-12T23:35:28.094230+05:30",
+  "generated_at_utc": "2026-12-13T07:32:05.203515Z",
+  "generated_at_ist": "2026-12-13T13:02:05.203518+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -398,17 +398,17 @@
           "title_fight": false
         },
         {
-          "red": "Damian Pinas",
-          "blue": "Chris Ewert",
+          "red": "Kyler Phillips",
+          "blue": "Ethyn Ewing",
           "red_rank": "",
           "blue_rank": "",
-          "red_odds": "-1300",
-          "blue_odds": "+800",
-          "red_country": "Aruba",
-          "blue_country": "Chile",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PINAS_DAMIAN_L_12-12.png?itok=9yDxLCd1",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWERT_CHRIS_R_12-12.png?itok=X_J0R1Nn",
-          "weight_class": "Light Heavyweight Bout",
+          "red_odds": "+220",
+          "blue_odds": "-275",
+          "red_country": "United States",
+          "blue_country": "United States",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PHILLIPS_KYLER_L_12-12.png?itok=8evdmdCe",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWING_ETHYN_R_12-12.png?itok=7iZO8NRS",
+          "weight_class": "Bantamweight Bout",
           "title_fight": false
         }
       ],
@@ -589,7 +589,7 @@
         "venue": "Scotiabank Arena",
         "city": "Toronto Canada",
         "country": "",
-        "main_card_start_utc": "2027-01-31T02:00:00Z",
+        "main_card_start_utc": "2027-01-31T01:00:00Z",
         "main_card": [
           {
             "red": "Joshua Van",
@@ -664,7 +664,7 @@
         ],
         "url": "https://www.ufc.com/event/ufc-336",
         "_source": "ufc.com",
-        "main_card_start_ist": "2027-01-31T07:30:00+05:30"
+        "main_card_start_ist": "2027-01-31T06:30:00+05:30"
       },
       {
         "name": "UFC Fight Night: Salkilld vs Saint Denis",
@@ -838,11 +838,11 @@
         "venue": "Kia Center",
         "city": "Orlando United States",
         "country": "",
-        "main_card_start_utc": "2027-02-20T22:00:00Z",
+        "main_card_start_utc": "2027-02-21T01:00:00Z",
         "main_card": [],
         "url": "https://www.ufc.com/event/ufc-337",
         "_source": "ufc.com",
-        "main_card_start_ist": "2027-02-21T03:30:00+05:30"
+        "main_card_start_ist": "2027-02-21T06:30:00+05:30"
       },
       {
         "name": "UFC Fight Night: TBD vs TBD: Main event TBA",
