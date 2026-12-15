@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-14T10:42:46.640790Z",
-  "generated_at_ist": "2026-12-14T16:12:46.640793+05:30",
+  "generated_at_utc": "2026-12-15T07:57:43.643802Z",
+  "generated_at_ist": "2026-12-15T13:27:43.643804+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -398,17 +398,17 @@
           "title_fight": false
         },
         {
-          "red": "Ryan Spann",
-          "blue": "Louie Sutherland",
+          "red": "Diego Ferreira",
+          "blue": "MarQuel Mederos",
           "red_rank": "",
           "blue_rank": "",
           "red_odds": "-",
           "blue_odds": "-",
-          "red_country": "United States",
-          "blue_country": "England",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/SPANN_RYAN_L_07-19.png?itok=MFNmAqFo",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/SUTHERLAND_LOUIE_R_05-02.png?itok=2WrWN3D0",
-          "weight_class": "Heavyweight Bout",
+          "red_country": "Brazil",
+          "blue_country": "United States",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/FERREIRA_DIEGO_L_08-08.png?itok=VaC_3lFI",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/MEDEROS_MARQUEL_R_04-11.png?itok=HESMG1Zj",
+          "weight_class": "Lightweight Bout",
           "title_fight": false
         }
       ],
@@ -513,8 +513,8 @@
             "blue": "Manel Kape",
             "red_rank": "C",
             "blue_rank": "#1",
-            "red_odds": "-120",
-            "blue_odds": "+100",
+            "red_odds": "-125",
+            "blue_odds": "+105",
             "red_country": "Myanmar",
             "blue_country": "Portugal",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/VAN_JOSHUA_L_BELT_09-19.png?itok=bbecsBBL",
@@ -565,17 +565,17 @@
             "title_fight": false
           },
           {
-            "red": "Gable Steveson",
-            "blue": "Terrance Chatman",
+            "red": "Marc-Andre Barriault",
+            "blue": "Tresean Gore",
             "red_rank": "",
             "blue_rank": "",
             "red_odds": "-",
             "blue_odds": "-",
-            "red_country": "United States",
+            "red_country": "Canada",
             "blue_country": "United States",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/STEVESON_GABLE_L_09-19.png?itok=RyrTYpzb",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/CHATMAN_TERRANCE_R_08-22.png?itok=mMQCOAIO",
-            "weight_class": "Heavyweight Bout",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/BARRIAULT_MARC-ANDRE_L_10-17.png?itok=mVD5lhNC",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/GORE_TRESEAN_R_08-15.png?itok=7NUG20w9",
+            "weight_class": "Middleweight Bout",
             "title_fight": false
           }
         ],
