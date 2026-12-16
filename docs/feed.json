@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-15T07:57:43.643802Z",
-  "generated_at_ist": "2026-12-15T13:27:43.643804+05:30",
+  "generated_at_utc": "2026-12-16T03:42:46.427128Z",
+  "generated_at_ist": "2026-12-16T09:12:46.427131+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -370,20 +370,6 @@
           "title_fight": false
         },
         {
-          "red": "Geoff Neal",
-          "blue": "Chris Curtis",
-          "red_rank": "",
-          "blue_rank": "",
-          "red_odds": "-",
-          "blue_odds": "-",
-          "red_country": "United States",
-          "blue_country": "United States",
-          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/NEAL_GEOFF_L_02-21.png?itok=897uHteu",
-          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/CURTIS_CHRIS_R_07-12.png?itok=pig__BmJ",
-          "weight_class": "Welterweight Bout",
-          "title_fight": false
-        },
-        {
           "red": "Chidi Njokuani",
           "blue": "Ignacio Bahamondes",
           "red_rank": "",
@@ -394,6 +380,20 @@
           "blue_country": "Chile",
           "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/NJOKUANI_CHIDI_L_08-15.png?itok=gkjvf1XA",
           "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-06/BAHAMONDES_IGNACIO_R_06-21.png?itok=esmpCFCf",
+          "weight_class": "Welterweight Bout",
+          "title_fight": false
+        },
+        {
+          "red": "Geoff Neal",
+          "blue": "Chris Curtis",
+          "red_rank": "",
+          "blue_rank": "",
+          "red_odds": "-",
+          "blue_odds": "-",
+          "red_country": "United States",
+          "blue_country": "United States",
+          "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/NEAL_GEOFF_L_02-21.png?itok=897uHteu",
+          "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/CURTIS_CHRIS_R_07-12.png?itok=pig__BmJ",
           "weight_class": "Welterweight Bout",
           "title_fight": false
         },
@@ -537,6 +537,20 @@
             "title_fight": true
           },
           {
+            "red": "Gable Steveson",
+            "blue": "Terrance Chatman",
+            "red_rank": "",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "United States",
+            "blue_country": "United States",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/STEVESON_GABLE_L_09-19.png?itok=RyrTYpzb",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/CHATMAN_TERRANCE_R_08-22.png?itok=mMQCOAIO",
+            "weight_class": "Heavyweight Bout",
+            "title_fight": false
+          },
+          {
             "red": "Lance Gibson Jr.",
             "blue": "Michael Johnson",
             "red_rank": "",
@@ -548,20 +562,6 @@
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-12/GIBSON_JR_LANCE_R_12-13.png?itok=nWDVqON9",
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/JOHNSON_MICHAEL_R_03-07.png?itok=XInNjFZr",
             "weight_class": "Lightweight Bout",
-            "title_fight": false
-          },
-          {
-            "red": "Tanner Boser",
-            "blue": "José Montanha",
-            "red_rank": "",
-            "blue_rank": "",
-            "red_odds": "-",
-            "blue_odds": "-",
-            "red_country": "Canada",
-            "blue_country": "Brazil",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/BOSER_TANNER_L_10-17.png?itok=QsIgnV2B",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/MONTANHA_JOSE_R_08-08.png?itok=5qIPwdqW",
-            "weight_class": "Heavyweight Bout",
             "title_fight": false
           },
           {
@@ -703,6 +703,20 @@
             "title_fight": false
           },
           {
+            "red": "Manon Fiorot",
+            "blue": "Wang Cong",
+            "red_rank": "#3",
+            "blue_rank": "#8",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "France",
+            "blue_country": "China",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/FIOROT_MANON_L_09-12.png?itok=VG4Yzh6j",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CONG_WANG_R_10-03.png?itok=ftE3XRFx",
+            "weight_class": "Women's Flyweight Bout",
+            "title_fight": false
+          },
+          {
             "red": "Jovan Leka",
             "blue": "Thomas Petersen",
             "red_rank": "",
@@ -729,20 +743,6 @@
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/ZECCHINI_MANOLO_R_04-04.png?itok=a7YTT375",
             "weight_class": "Featherweight Bout",
             "title_fight": false
-          },
-          {
-            "red": "Mitch Raposo",
-            "blue": "Alex Perez",
-            "red_rank": "",
-            "blue_rank": "",
-            "red_odds": "-",
-            "blue_odds": "-",
-            "red_country": "United States",
-            "blue_country": "United States",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/RAPOSO_MITCH_L_11-07.png?itok=QZSufPYg",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PEREZ_ALEX_R_04-27.png?itok=33f_sFDd",
-            "weight_class": "Flyweight Bout",
-            "title_fight": false
           }
         ],
         "url": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
@@ -762,8 +762,8 @@
             "blue": "Nassourdine Imavov",
             "red_rank": "C",
             "blue_rank": "#3",
-            "red_odds": "-",
-            "blue_odds": "-",
+            "red_odds": "-130",
+            "blue_odds": "+110",
             "red_country": "United States",
             "blue_country": "France",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-01/STRICKLAND_SEAN_L_BELT_01-20.png?itok=YHVvkPC2",
@@ -776,13 +776,27 @@
             "blue": "Mike Perry",
             "red_rank": "",
             "blue_rank": "",
-            "red_odds": "-",
-            "blue_odds": "-",
+            "red_odds": "+150",
+            "blue_odds": "-180",
             "red_country": "United States",
             "blue_country": "United States",
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-06/MASVIDAL_JORGE_L_04-08.png?itok=Xnf69U1p",
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-07/PERRY_MIKE_R_04-10.png?itok=3LvlAE3O",
             "weight_class": "Welterweight Bout",
+            "title_fight": false
+          },
+          {
+            "red": "Charles Jourdain",
+            "blue": "Rob Font",
+            "red_rank": "",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "Canada",
+            "blue_country": "Puerto Rico",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/JOURDAIN_CHARLES_L_10-18.png?itok=odE9Coqk",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/FONT_ROB_R_10-19.png?itok=evxWHBuK",
+            "weight_class": "Bantamweight Bout",
             "title_fight": false
           }
         ],
