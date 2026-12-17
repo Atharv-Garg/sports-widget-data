@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T09:44:34.817489Z",
-  "generated_at_ist": "2026-12-17T15:14:34.817492+05:30",
+  "generated_at_utc": "2026-12-17T16:04:12.314699Z",
+  "generated_at_ist": "2026-12-17T21:34:12.314702+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -800,20 +800,6 @@
             "title_fight": false
           },
           {
-            "red": "Anthony Wint",
-            "blue": "Allen Frye Jr.",
-            "red_rank": "",
-            "blue_rank": "",
-            "red_odds": "-",
-            "blue_odds": "-",
-            "red_country": "United States",
-            "blue_country": "United States",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/WINT_ANTHONY_L_10-03.png?itok=nmzOVzRl",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/FRYE_JR_ALLEN_L_10-10.png?itok=L0ASo_Lj",
-            "weight_class": "Heavyweight Bout",
-            "title_fight": false
-          },
-          {
             "red": "Charles Jourdain",
             "blue": "Rob Font",
             "red_rank": "",
@@ -825,6 +811,20 @@
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/JOURDAIN_CHARLES_L_10-18.png?itok=odE9Coqk",
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/FONT_ROB_R_10-19.png?itok=evxWHBuK",
             "weight_class": "Bantamweight Bout",
+            "title_fight": false
+          },
+          {
+            "red": "Maycee Barber",
+            "blue": "Carli Judice",
+            "red_rank": "#7",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "United States",
+            "blue_country": "United States",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-12/BARBER_MAYCEE_L_12-06.png?itok=Cr6Up2gA",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/JUDICE_CARLI_R_02-21.png?itok=OsuDiPxc",
+            "weight_class": "Women's Flyweight Bout",
             "title_fight": false
           }
         ],
