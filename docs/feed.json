@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T16:47:10.205302Z",
-  "generated_at_ist": "2026-12-29T22:17:10.205305+05:30",
+  "generated_at_utc": "2026-12-29T22:27:07.691374Z",
+  "generated_at_ist": "2026-12-30T03:57:07.691377+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -454,6 +454,20 @@
             "title_fight": false
           },
           {
+            "red": "Curtis Blaydes",
+            "blue": "Tyrell Fortune",
+            "red_rank": "#6",
+            "blue_rank": "#14",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "United States",
+            "blue_country": "United States",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/BLAYDES_CURTIS_L_04-11.png?itok=i-jWb-Lj",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/FORTUNE_TYRELL_R_07-25.png?itok=KQxOynQi",
+            "weight_class": "Heavyweight Bout",
+            "title_fight": false
+          },
+          {
             "red": "Neil Magny",
             "blue": "Daniil Donchenko",
             "red_rank": "",
@@ -479,20 +493,6 @@
             "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/BEKOEV_AZAMAT_L_04-04.png?itok=pTz5dH8s",
             "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/MCCONICO_ERIC_R_08-15.png?itok=992sYOJR",
             "weight_class": "Middleweight Bout",
-            "title_fight": false
-          },
-          {
-            "red": "Yadier del Valle",
-            "blue": "Ezra Elliot",
-            "red_rank": "",
-            "blue_rank": "",
-            "red_odds": "-",
-            "blue_odds": "-",
-            "red_country": "Cuba",
-            "blue_country": "United States",
-            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/DEL_VALLE_YADIER_L_05-17.png?itok=ifboIuAk",
-            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/ELLIOT_EZRA_L_07-18.png?itok=R0uEicnm",
-            "weight_class": "Featherweight Bout",
             "title_fight": false
           }
         ],
@@ -833,13 +833,28 @@
         "main_card_start_ist": "2027-02-21T06:30:00+05:30"
       },
       {
-        "name": "UFC Fight Night: TBD vs TBD: Main event TBA",
+        "name": "UFC Fight Night: Fiziev vs Ribovics",
         "kind": "Fight Night",
         "venue": "Meta APEX",
         "city": "Las Vegas United States",
         "country": "",
         "main_card_start_utc": "2027-02-28T01:00:00Z",
-        "main_card": [],
+        "main_card": [
+          {
+            "red": "Rafael Fiziev",
+            "blue": "Esteban Ribovics",
+            "red_rank": "#13",
+            "blue_rank": "",
+            "red_odds": "-",
+            "blue_odds": "-",
+            "red_country": "Azerbaijan",
+            "blue_country": "Argentina",
+            "red_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/FIZIEV_RAFAEL_L_06-27.png?itok=QlFaTocy",
+            "blue_img": "https://www.ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/RIBOVICS_ESTEBAN_R_10-03.png?itok=Z7oCadsr",
+            "weight_class": "Lightweight Bout",
+            "title_fight": false
+          }
+        ],
         "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
         "_source": "ufc.com",
         "main_card_start_ist": "2027-02-28T06:30:00+05:30"
