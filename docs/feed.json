@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-02T03:27:34.793303Z",
-  "generated_at_ist": "2027-01-02T08:57:34.793305+05:30",
+  "generated_at_utc": "2027-01-02T10:50:26.897477Z",
+  "generated_at_ist": "2027-01-02T16:20:26.897480+05:30",
   "f1": {
     "next": {
       "name": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2027",
@@ -48,7 +48,7 @@
         "short_name": "Bahrain Grand Prix",
         "round": 1310,
         "circuit": "Sakhir",
-        "location": "Bahrain",
+        "location": "Sakhir",
         "country": "Bahrain",
         "flag_emoji": "🇧🇭",
         "external_url": "https://www.formula1.com/en/racing/2027.html",
